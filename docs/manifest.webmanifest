@@ -1,0 +1,14 @@
+{
+  "name": "NeuroAssist live captions",
+  "short_name": "NeuroAssist",
+  "description": "Real-time captions in your browser. Free, no account.",
+  "start_url": "captions.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F1E3D",
+  "theme_color": "#0F1E3D",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,17 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-motion="on">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Not found – NeuroAssist</title>
-  <link rel="stylesheet" href="static/css/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | NeuroAssist</title>
+<meta name="description" content="Page not found.">
+<meta name="theme-color" content="#0F1E3D">
+<meta property="og:title" content="Page not found | NeuroAssist">
+<meta property="og:description" content="Page not found.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(d){
+/* Display mode and motion are saved in four places (local storage, session storage, a cookie and window.name) with a time stamp. The newest wins, so a choice sticks on every page. */
+var P=window.NA_PREF={
+ rd:function(k){var c=[],v,i,m;
+  try{v=localStorage.getItem(k);v&&c.push(v)}catch(e){}
+  try{v=sessionStorage.getItem(k);v&&c.push(v)}catch(e){}
+  try{m=document.cookie.match(new RegExp("(?:^|; )"+k.replace(/\./g,"\\.")+"=([^;]*)"));m&&c.push(decodeURIComponent(m[1]))}catch(e){}
+  try{v=JSON.parse(window.name||"{}")["na:"+k];v&&c.push(v)}catch(e){}
+  try{v=new URLSearchParams(location.search).get(k==="neuroassist.theme"?"th":"mo");v&&c.push(v+"|"+Date.now())}catch(e){}
+  var best=null,bt=-1;for(i=0;i<c.length;i++){var p=String(c[i]).split("|"),t=+p[1]||0;if(t>bt){bt=t;best=p[0]}}return best},
+ wr:function(k,v){var s=v+"|"+Date.now(),o;
+  try{localStorage.setItem(k,s)}catch(e){}
+  try{sessionStorage.setItem(k,s)}catch(e){}
+  try{document.cookie=k+"="+encodeURIComponent(s)+"; path=/; max-age=31536000; SameSite=Lax"}catch(e){}
+  try{try{o=JSON.parse(window.name||"{}")||{}}catch(e){o={}}o["na:"+k]=s;window.name=JSON.stringify(o)}catch(e){}}
+};
+function ap(){var t=P.rd("neuroassist.theme");if(t!=="light"&&t!=="dark"&&t!=="contrast")t="light";d.setAttribute("data-theme",t);
+var m=P.rd("neuroassist.motion");if(m!=="on"&&m!=="off")m="on";d.setAttribute("data-motion",m);return[t,m]}
+P.apply=ap;ap();d.className+=" js"})(document.documentElement)</script>
 </head>
-<body class="layout-marketing" data-nav="marketing" data-nav-depth="0" data-active="" data-show-footer="false">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div id="nav-root"></div>
-  <main id="main-content" class="main-marketing">
-    <p class="muted"><a href="index.html">Home</a> · <a href="app/captions.html">Captions</a></p>
-  </main>
-  <script src="static/js/nav.js" defer></script>
-</body>
-</html>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="40">NeuroAssist</a>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-ico" aria-hidden="true"></span>Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a class="nav-link" href="captions.html"><strong>Live captions</strong><span>Start captioning right now</span></a>
+    <a class="nav-link" href="why.html"><strong>Why NeuroAssist</strong><span>What makes it different, and how it compares</span></a>
+    <a class="nav-link" href="watch.html"><strong>Watch shared captions</strong><span>Read captions someone is sharing with you</span></a>
+    <a class="nav-link" href="transcripts.html"><strong>Transcripts</strong><span>Your saved sessions</span></a>
+    <a class="nav-link" href="privacy.html"><strong>Privacy</strong><span>Where your audio goes</span></a>
+    <button class="nav-link" id="tour-btn" type="button"><strong>Take a tour</strong><span>A short walkthrough of this page</span></button>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-btn" type="button">Theme: Dark</button>
+      <button class="icon-btn" id="motion-btn" type="button">Motion: On</button>
+    </div>
+  </nav>
+</div></header>
+<main id="main" tabindex="-1" class="">
+<div class="wrap"><div class="page-head"><h1>That page isn't here</h1><p>The link may be old or mistyped.</p></div><p><a class="btn btn-primary" href="index.html">Go to the home page</a></p></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><strong>NeuroAssist</strong><p style="margin:.4rem 0 0">Real-time captions in your browser. Free, no account.</p></div>
+    <nav aria-label="Footer"><ul>
+      <li><a href="captions.html">Live captions</a></li>
+      <li><a href="watch.html">Watch shared captions</a></li>
+      <li><a href="transcripts.html">Transcripts</a></li>
+      <li><a href="why.html">Why NeuroAssist</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="https://github.com/EshunBurge/Project.NeuroAssist">Source on GitHub</a></li>
+    </ul></nav>
+  </div>
+  <p class="legal">&copy; <span id="year">2026</span> NeuroAssist. Captions are generated automatically and can contain mistakes. They are not a substitute for a professional captioner when you are entitled to one, and shouldn't be relied on for medical, legal or safety-critical situations.</p>
+</div></footer>
+<script>window.NA_TOUR=[{"sel": "main h1", "title": "You are here", "body": "This page's heading tells you where you are."}, {"sel": "#menu-btn", "title": "Menu", "body": "Every page, the theme and motion settings, and this tour are in the menu."}];</script>
+<script src="assets/js/common.js"></script>
+
+</body></html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transcripts | NeuroAssist</title>
+<meta name="description" content="Your saved NeuroAssist caption sessions. Search, read, edit, copy and export them as text, SRT or VTT.">
+<meta name="theme-color" content="#0F1E3D">
+<meta property="og:title" content="Transcripts | NeuroAssist">
+<meta property="og:description" content="Your saved NeuroAssist caption sessions. Search, read, edit, copy and export them as text, SRT or VTT.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(d){
+/* Display mode and motion are saved in four places (local storage, session storage, a cookie and window.name) with a time stamp. The newest wins, so a choice sticks on every page. */
+var P=window.NA_PREF={
+ rd:function(k){var c=[],v,i,m;
+  try{v=localStorage.getItem(k);v&&c.push(v)}catch(e){}
+  try{v=sessionStorage.getItem(k);v&&c.push(v)}catch(e){}
+  try{m=document.cookie.match(new RegExp("(?:^|; )"+k.replace(/\./g,"\\.")+"=([^;]*)"));m&&c.push(decodeURIComponent(m[1]))}catch(e){}
+  try{v=JSON.parse(window.name||"{}")["na:"+k];v&&c.push(v)}catch(e){}
+  try{v=new URLSearchParams(location.search).get(k==="neuroassist.theme"?"th":"mo");v&&c.push(v+"|"+Date.now())}catch(e){}
+  var best=null,bt=-1;for(i=0;i<c.length;i++){var p=String(c[i]).split("|"),t=+p[1]||0;if(t>bt){bt=t;best=p[0]}}return best},
+ wr:function(k,v){var s=v+"|"+Date.now(),o;
+  try{localStorage.setItem(k,s)}catch(e){}
+  try{sessionStorage.setItem(k,s)}catch(e){}
+  try{document.cookie=k+"="+encodeURIComponent(s)+"; path=/; max-age=31536000; SameSite=Lax"}catch(e){}
+  try{try{o=JSON.parse(window.name||"{}")||{}}catch(e){o={}}o["na:"+k]=s;window.name=JSON.stringify(o)}catch(e){}}
+};
+function ap(){var t=P.rd("neuroassist.theme");if(t!=="light"&&t!=="dark"&&t!=="contrast")t="light";d.setAttribute("data-theme",t);
+var m=P.rd("neuroassist.motion");if(m!=="on"&&m!=="off")m="on";d.setAttribute("data-motion",m);return[t,m]}
+P.apply=ap;ap();d.className+=" js"})(document.documentElement)</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="40">NeuroAssist</a>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-ico" aria-hidden="true"></span>Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a class="nav-link" href="captions.html"><strong>Live captions</strong><span>Start captioning right now</span></a>
+    <a class="nav-link" href="why.html"><strong>Why NeuroAssist</strong><span>What makes it different, and how it compares</span></a>
+    <a class="nav-link" href="watch.html"><strong>Watch shared captions</strong><span>Read captions someone is sharing with you</span></a>
+    <a class="nav-link" href="transcripts.html" aria-current="page"><strong>Transcripts</strong><span>Your saved sessions</span></a>
+    <a class="nav-link" href="privacy.html"><strong>Privacy</strong><span>Where your audio goes</span></a>
+    <button class="nav-link" id="tour-btn" type="button"><strong>Take a tour</strong><span>A short walkthrough of this page</span></button>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-btn" type="button">Theme: Dark</button>
+      <button class="icon-btn" id="motion-btn" type="button">Motion: On</button>
+    </div>
+  </nav>
+</div></header>
+<main id="main" tabindex="-1" class="">
+
+<div class="wrap">
+  <div class="page-head"><h1 id="tr-title">Transcripts</h1><p id="tr-sub">Sessions you save from the captions page. They stay in this browser on this device.</p></div>
+  <div id="view"></div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><strong>NeuroAssist</strong><p style="margin:.4rem 0 0">Real-time captions in your browser. Free, no account.</p></div>
+    <nav aria-label="Footer"><ul>
+      <li><a href="captions.html">Live captions</a></li>
+      <li><a href="watch.html">Watch shared captions</a></li>
+      <li><a href="transcripts.html">Transcripts</a></li>
+      <li><a href="why.html">Why NeuroAssist</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="https://github.com/EshunBurge/Project.NeuroAssist">Source on GitHub</a></li>
+    </ul></nav>
+  </div>
+  <p class="legal">&copy; <span id="year">2026</span> NeuroAssist. Captions are generated automatically and can contain mistakes. They are not a substitute for a professional captioner when you are entitled to one, and shouldn't be relied on for medical, legal or safety-critical situations.</p>
+</div></footer>
+<script>window.NA_TOUR=[{"sel": "main h1", "title": "You are here", "body": "This page's heading tells you where you are."}, {"sel": "#menu-btn", "title": "Menu", "body": "Every page, the theme and motion settings, and this tour are in the menu."}];</script>
+<script src="assets/js/common.js"></script>
+<script>
+(function(){
+  var view=document.getElementById("view"),H=document.getElementById("tr-title"),S=document.getElementById("tr-sub"),NAu=window.NA;
+  var query="",editing=false;
+  function dateStr(ms){return new Date(ms).toLocaleString([],{dateStyle:"medium",timeStyle:"short"})}
+  function btn(label,id,cls){return '<button type="button" class="btn '+(cls||"btn-line")+' btn-sm" data-act="'+id+'">'+label+'</button>'}
+  function list(){
+    H.textContent="Transcripts";S.textContent="Sessions you save from the captions page. They stay in this browser on this device.";
+    var all=NA.sessions.list();
+    if(!all.length){view.innerHTML='<div class="panel"><h2>No transcripts yet</h2><p class="muted">Start captions, then press Save. Your session will show up here.</p><a class="btn btn-primary" href="captions.html">Start captions</a></div>';return}
+    var q=query.toLowerCase();
+    var items=all.filter(function(s){return !q||s.title.toLowerCase().indexOf(q)>-1||s.segments.some(function(g){return g.text.toLowerCase().indexOf(q)>-1})});
+    var html='<div class="row" style="margin:0 0 2rem;align-items:flex-end"><div style="flex:1;min-width:14rem"><label class="lbl" for="q" style="font-weight:700;display:block;margin-bottom:.3rem">Search transcripts</label><input id="q" type="search" value="'+NA.esc(query)+'" placeholder="Search titles and text"></div>'+btn("Back up all (JSON)","backup")+'<label class="btn btn-line btn-sm" style="cursor:pointer">Restore backup<input type="file" id="restore" accept="application/json" hidden></label></div><div class="list">';
+    if(!items.length)html+='<p class="muted">Nothing matches that search.</p>';
+    items.forEach(function(s){
+      var prev=s.segments.slice(0,2).map(function(g){return g.text}).join(" ");
+      html+='<article class="item"><h2><a class="open" href="#'+s.id+'">'+NA.esc(s.title)+'</a></h2><div class="meta">'+dateStr(s.created)+' &middot; '+NA.clock(s.durationMs)+' &middot; '+NA.words(s.segments)+' words</div><p class="muted" lang="'+NA.esc(NA.bcp(s.lang||"en"))+'" style="margin:.2rem 0 0">'+NA.esc(prev.length>180?prev.slice(0,180)+"...":prev)+'</p></article>';
+    });
+    view.innerHTML=html+'</div>';
+    var qi=document.getElementById("q");
+    qi.oninput=function(){query=qi.value;var pos=qi.selectionStart;list();var n=document.getElementById("q");n.focus();n.setSelectionRange(pos,pos)};
+    view.querySelector('[data-act="backup"]').onclick=function(){NA.download("neuroassist-backup.json",JSON.stringify(NA.sessions.list(),null,2),"application/json")};
+    document.getElementById("restore").onchange=function(e){
+      var f=e.target.files[0];if(!f)return;var r=new FileReader();
+      r.onload=function(){try{var inc=JSON.parse(r.result);if(!Array.isArray(inc))throw 0;
+        var cur=NA.sessions.list(),ids={};cur.forEach(function(s){ids[s.id]=1});
+        var add=inc.filter(function(s){return s&&s.id&&Array.isArray(s.segments)&&typeof s.title==="string"&&!ids[s.id]});
+        NA.sessions.saveAll(add.concat(cur));NA.toast("Restored "+add.length+" transcript"+(add.length===1?"":"s"));list();
+      }catch(x){NA.toast("That file isn't a NeuroAssist backup")}};
+      r.readAsText(f)};
+  }
+  function detail(id){
+    var s=NA.sessions.get(id);
+    if(!s){H.textContent="Transcript not found";S.innerHTML='It may have been deleted. <a href="transcripts.html">Back to all transcripts</a>';view.innerHTML="";return}
+    H.textContent=s.title;S.textContent=dateStr(s.created)+" · "+NA.clock(s.durationMs)+" · "+NA.words(s.segments)+" words";
+    var html='<div class="row" style="margin:0 0 2rem"><a class="btn btn-line btn-sm" href="transcripts.html">All transcripts</a>'+(editing?btn("Save changes","save","btn-primary")+btn("Cancel","cancel"):btn("Edit text","edit")+btn("Copy text","copy")+btn("Export text","txt")+btn("Export SRT","srt")+btn("Export VTT","vtt")+btn("Delete","del"))+'</div><div class="doc" id="doc" lang="'+NA.esc(NA.bcp(s.lang||"en"))+'">';
+    s.segments.forEach(function(g,i){
+      if(editing){html+='<div class="edit-line"><label for="ed'+i+'"><span class="t">'+NA.clock(g.start)+'</span> Line text</label><textarea id="ed'+i+'" rows="2" data-i="'+i+'">'+NA.esc(g.text)+'</textarea><label class="check"><input type="checkbox" data-u="'+i+'"'+(g.flag?" checked":"")+'> Marked unclear</label></div>';return}
+      html+='<p'+(g.flag?' class="flagged"':'')+'><span class="t">'+NA.clock(g.start)+'</span>'+(g.who?'<span class="who s'+(g.si||1)+'">'+NA.esc(g.who)+'</span>':'')+NA.esc(g.text)+(g.tr?'<span class="tr" lang="'+NA.esc(g.tlang||s.tlang||"en")+'">'+NA.esc(g.tr)+'</span>':'')+(g.flag?'<span class="tag">Marked unclear</span>':'')+'</p>';
+    });
+    view.innerHTML=html+'</div>';
+    view.onclick=function(e){var a=e.target.getAttribute&&e.target.getAttribute("data-act");if(!a)return;
+      if(a==="edit"){editing=true;detail(id)}
+      if(a==="cancel"){editing=false;detail(id)}
+      if(a==="save"){view.querySelectorAll("textarea").forEach(function(t){var g=s.segments[+t.getAttribute("data-i")],v=t.value.replace(/\s+/g," ").trim();if(v&&v!==g.text){g.text=v;delete g.tr;delete g.tlang}});
+        view.querySelectorAll("[data-u]").forEach(function(c){s.segments[+c.getAttribute("data-u")].flag=c.checked||undefined});
+        var ok=NA.sessions.upsert(s);editing=false;detail(id);NA.toast(ok?"Changes saved":"Couldn't save. Browser storage is full or blocked.")}
+      if(a==="copy")navigator.clipboard.writeText(NA.toTXT(s.segments,false)).then(function(){NA.toast("Copied transcript")},function(){NA.toast("Couldn't copy. Use Export text instead.")});
+      if(a==="txt")NA.download(NA.slug(s.title)+".txt",NA.toTXT(s.segments,true));
+      if(a==="srt")NA.download(NA.slug(s.title)+".srt",NA.toSRT(s.segments));
+      if(a==="vtt")NA.download(NA.slug(s.title)+".vtt",NA.toVTT(s.segments),"text/vtt");
+      if(a==="del"){e.target.textContent="Delete for good?";e.target.setAttribute("data-act","del2")}
+      if(a==="del2"){NA.sessions.remove(s.id);location.hash="";}
+    };
+  }
+  function route(){var id=location.hash.slice(1);view.onclick=null;editing=false;id?detail(id):list()}
+  window.addEventListener("hashchange",route);document.addEventListener("DOMContentLoaded",route);
+})();
+</script>
+</body></html>

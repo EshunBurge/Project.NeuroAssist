@@ -8,26 +8,4 @@ NeuroAssist turns speech into live captions directly in your browser to removes 
 
 ## Open the App
 
-Click or copy and paste the link below into your browser.
-
-https://eshun.net/neruoassistdemo/
-
----
-
-## How to Use
-
-1. Open the website  
-2. Click Start Captions
-3. Allow microphone access  
-4. Start speaking  
-
-Live captions will appear automatically.
-
----
-
-## Features
-
-- Real time speech to text captions
-- Browser accessibility support
-- Simple and easy to navigate design
-- Live captioning fast and easy
+https://eshunburge.github.io/Project.NeuroAssist/
